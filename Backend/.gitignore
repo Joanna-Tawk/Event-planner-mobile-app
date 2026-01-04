@@ -1,0 +1,15 @@
+# Node
+backend/node_modules/
+backend/.env
+
+# Flutter
+Frontend/build/
+Frontend/.dart_tool/
+Frontend/.idea/
+Frontend/.vscode/
+Frontend/.flutter-plugins
+Frontend/.flutter-plugins-dependencies
+
+# OS
+.DS_Store
+Thumbs.dbr
